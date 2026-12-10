@@ -1,0 +1,62 @@
+:root {
+  --bg: #04161d;
+  --panel: #0a2733;
+  --ink: #d9f5ee;
+  --muted: #8fbdb9;
+  --teal: #4fe3d0;
+  --amber: #f5b25e;
+  --line: #1c5667;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 18px/1.5 ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px;
+}
+.screen {
+  width: 100%;
+  max-width: 720px;
+  border: 3px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  padding: 20px;
+}
+h1 { margin: 0; color: var(--teal); font-size: clamp(1.5rem, 6vw, 2.2rem); letter-spacing: 0.02em; }
+.sub { margin: 2px 0 16px; color: var(--amber); }
+h2 { margin: 0 0 8px; font-size: 1.4rem; color: var(--amber); }
+p { margin: 0 0 12px; }
+
+.status { border: 2px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 16px; background: var(--bg); }
+.stat { display: grid; grid-template-columns: 6.5em 1fr auto; column-gap: 10px; align-items: baseline; font-size: 0.85rem; line-height: 1.7; }
+.stat .k { color: var(--muted); }
+.stat .v { color: var(--ink); text-align: right; white-space: nowrap; }
+.stat .bar { color: var(--teal); letter-spacing: 1px; overflow: hidden; white-space: nowrap; }
+
+.stage { min-height: 220px; }
+.month { color: var(--muted); font-size: 0.85rem; letter-spacing: 0.08em; margin-bottom: 4px; }
+.big { font-size: 1.15rem; color: var(--ink); }
+.delta { color: var(--teal); font-size: 0.95rem; }
+
+.buttons { display: grid; gap: 10px; margin-top: 12px; }
+button {
+  font: inherit;
+  text-align: left;
+  color: var(--bg);
+  background: var(--teal);
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: #7cf0e1; }
+button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+button:disabled { background: #1a4452; color: #6b8f96; cursor: not-allowed; }
+
+footer { margin-top: 16px; color: var(--muted); font-size: 0.8rem; }
+footer p { margin: 0; }
